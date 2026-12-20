@@ -32,6 +32,11 @@ its assigned action. Set Double click to **Ignore** to remove this wait.
 Reader actions such as page turn and footnotes apply while reading. Sleep,
 screen refresh, Confirm, and the frontlight retain their usual behavior.
 
+**Night Mode** is offered for both **Short click** and **Double click** on every
+device. It toggles **Settings → Display → Night Mode** from any screen and
+redraws with a full refresh so the old polarity does not ghost. On touch
+devices it is also offered for the Home button gestures.
+
 On X4 Pro, set **Home button gestures → Tap → Browse Files** to return from
 a reading page to the folder containing the current book. You can also assign
 Browse Files to Double Tap or Long Press. These assignments apply while reading;
